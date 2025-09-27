@@ -1,1 +1,1 @@
-# Scientist_Gallery
+A curated gallery project highlighting scientists and their contributions related to mobile computing technology, featuring daily facts as delivered in university lectures. This project is educational and aims to inspire students and enthusiasts about the impact of key scientists in mobile computing.
